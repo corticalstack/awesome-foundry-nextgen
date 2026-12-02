@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Lab 10-06, Foundry IQ knowledge base with Microsoft Retriever 1 (preview). The knowledge base plans its searches with Retriever 1, which Foundry IQ hosts, so no planning model is deployed. An agent writes the cited answer over MCP.
+  - Retriever 1 is not available in Sweden Central, where the lab-10 search service lives, so `r1-search.bicep` deploys a second Basic search service in North Europe with the standard knowledge retrieval plan and the role assignments the notebook and the project need.
+  - `azure-search-documents` is now `>=12.2.0b1`, the first release with the Retriever 1 model class and the `2026-11-01-preview` API version.
+  - `iq_helpers.create_mcp_connection` takes an optional `api_version` for the MCP endpoint.
 - Lab 08-13, long-running conversations for a newsletter. One Foundry conversation per edition of the fictional Contoso Daily Brief contains the edition's articles and has the edition id in its metadata.
   - 08-13-01 creates `newsletter-agent`, a prompt agent with no tools, and one conversation per edition, then asks a first question in each.
   - 08-13-02 starts from a fresh kernel with no stored ids: it lists the conversations on the agent endpoint, finds one by edition id, reads its history back, resumes it by conversation id and updates its metadata.
