@@ -416,7 +416,7 @@ requires-dist = [
     { name = "azure-identity", specifier = ">=1.26.0" },
     { name = "azure-monitor-opentelemetry", specifier = ">=1.6.0" },
     { name = "azure-monitor-query", specifier = ">=1.4.0" },
-    { name = "azure-search-documents", specifier = ">=12.1.0b2" },
+    { name = "azure-search-documents", specifier = ">=12.2.0b1" },
     { name = "datasets", specifier = ">=3.0.0" },
     { name = "jinja2", specifier = ">=3.0.0" },
     { name = "openai", specifier = ">=3.0.0" },
@@ -626,16 +626,16 @@ wheels = [
 
 [[package]]
 name = "azure-search-documents"
-version = "12.1.0b2"
+version = "12.2.0b1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "azure-core" },
     { name = "isodate" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/86/bf/af84127683331d25590cc6294263049756303ded29175c9589bc5a7aafcc/azure_search_documents-12.1.0b2.tar.gz", hash = "sha256:6113e1feafbb76ac6e3876b4fa93eb998da227e71a85cf263307585f7161d032", size = 647484, upload-time = "2026-08-28T23:19:32.792Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e8/df/1b7edd62c37d2cbb9083198cf83d06eac47edfd554ab3311db2761258f5a/azure_search_documents-12.2.0b1.tar.gz", hash = "sha256:06cbad0f1a842b1dfea1f608d69dfd6de13eb7ba79b9dcf4943f63503ea67bc6", size = 781366, upload-time = "2026-11-16T20:01:27.412Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a5/ea/d8286fcbb791de68c10824dbf6e727430ef517540cc636c88d0514903312/azure_search_documents-12.1.0b2-py3-none-any.whl", hash = "sha256:bd18655b5bff6f9b4f57ea3e70122498fd1aedae0eb10636d11aedfd8db1b6aa", size = 515140, upload-time = "2026-08-28T23:19:34.544Z" },
+    { url = "https://files.pythonhosted.org/packages/ad/33/038477c7fb943caf9df6c3c89f3091e3ec3122e2df9a52f2127b69e5e665/azure_search_documents-12.2.0b1-py3-none-any.whl", hash = "sha256:cc7ba35bff9bf9973e3ff35d147feeabdbb12239d03ef2764643929e85074612", size = 588489, upload-time = "2026-11-16T20:01:29.575Z" },
 ]
 
 [[package]]
