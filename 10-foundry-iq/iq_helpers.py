@@ -17,10 +17,10 @@ def get_mgmt_token() -> str:
 def create_mcp_connection(subscription_id: str, resource_group: str, 
                           account_name: str, project_name: str,
                           connection_name: str, search_endpoint: str, 
-                          kb_name: str) -> dict:
+                          kb_name: str, api_version: str = "2025-11-01-preview") -> dict:
     """Create a RemoteTool (MCP) connection from Foundry project to knowledge base."""
-    
-    mcp_endpoint = f"{search_endpoint}/knowledgebases/{kb_name}/mcp?api-version=2025-11-01-preview"
+
+    mcp_endpoint = f"{search_endpoint}/knowledgebases/{kb_name}/mcp?api-version={api_version}"
     
     url = (f"https://management.azure.com/subscriptions/{subscription_id}"
            f"/resourceGroups/{resource_group}"

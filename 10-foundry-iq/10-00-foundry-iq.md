@@ -18,6 +18,7 @@ absorbs a new workload capability without additional infrastructure overhead.
 | [`10-03-knowledge-base-setup.ipynb`](10-03-knowledge-base-setup.ipynb) | Builds the Foundry IQ object hierarchy on top of the search index: Knowledge Source → dual Knowledge Bases (minimal and low reasoning effort) → MCP connection → versioned agent. Includes inline KB validation and a security-trimming demonstration via `filterAddOn`. |
 | [`10-04-search-patterns.ipynb`](10-04-search-patterns.ipynb) | Demonstrates the six raw Azure AI Search retrieval patterns in isolation - BM25, vector, hybrid RRF, semantic reranker, OData-filtered, and security-trimmed - to show what the Foundry IQ agentic pipeline does under the hood. |
 | [`10-05-agent-iq-queries.ipynb`](10-05-agent-iq-queries.ipynb) | Sends research queries to the versioned agent via the Responses API. The agent invokes the KB over MCP, triggering the full agentic retrieval pipeline (query decomposition → parallel sub-queries → semantic rerank → cited synthesis). Demonstrates multi-intent, temporal, cross-lingual, and out-of-scope query handling. |
+| [`10-06-retriever-1-knowledge-base.ipynb`](10-06-retriever-1-knowledge-base.ipynb) | Optional, preview. Builds a knowledge base whose search planning is done by Microsoft Retriever 1, hosted by Foundry IQ, so no planning model is deployed. Needs a second Basic search service in a Retriever 1 region (North Europe) with the standard plan, which the notebook deploys. An agent writes the cited answer. |
 
 ## Run order
 
@@ -27,10 +28,11 @@ absorbs a new workload capability without additional infrastructure overhead.
 10-03-knowledge-base-setup        ← build KB stack, create agent
 10-04-search-patterns             ← optional: explore raw search primitives
 10-05-agent-iq-queries            ← run agent queries end-to-end
+10-06-retriever-1-knowledge-base  ← optional: Retriever 1 on a second search service
 ```
 
 `10-04-search-patterns` can be run any time after `10-02` - it is standalone and does
-not depend on `10-03`.
+not depend on `10-03`. `10-06-retriever-1-knowledge-base` needs only `10-01` and the dataset CSV from `10-02`.
 
 ## Architecture
 

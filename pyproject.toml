@@ -12,7 +12,7 @@ dependencies = [
     "azure-ai-agents>=1.2.0b6",
     # Preview line: the Foundry IQ labs use knowledge base answer synthesis,
     # which agent-framework-azure-ai-search only allows on a preview build.
-    "azure-search-documents>=12.1.0b2",
+    "azure-search-documents>=12.2.0b1",
     "openai>=3.0.0",
     # Agent Framework. agent-framework-azure-ai stopped at 1.0.0rc6; the
     # AzureAISearchContextProvider it provided now ships in -azure-ai-search.
